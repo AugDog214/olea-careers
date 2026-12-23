@@ -1438,6 +1438,14 @@
 }
 .deck-photo--3 + .deck-text { background: transparent; }
 
+@media (max-width: 767px) {
+  .deck-photo--3.deck-photo--approved img {
+    top: -36vw;
+    height: calc(100% + 36vw);
+    object-position: center top;
+  }
+}
+
 .deck-text .pillar-num {
   color: var(--cyan);
 }
