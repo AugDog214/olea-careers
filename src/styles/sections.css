@@ -1430,6 +1430,14 @@
   z-index: 1;
 }
 
+/* Keep the fee card's photo shading continuous behind its copy. */
+.deck-photo--3::before {
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(180deg, rgba(7, 20, 53, 0) 16%, rgba(7, 20, 53, 0.55) 46%, rgba(7, 20, 53, 0.82) 75%, rgba(7, 20, 53, 0.97) 100%);
+}
+.deck-photo--3 + .deck-text { background: transparent; }
+
 .deck-text .pillar-num {
   color: var(--cyan);
 }
